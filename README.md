@@ -4,12 +4,15 @@
 
 Game design and programming student exploring gameplay systems, level design and interactive experiences. Building practical projects that combine creative problem-solving with software development.
 
+**[View my résumé](https://github.com/KaverySmith/KaverySmith/blob/main/RESUME.md)**
+
 ## Areas of focus
 
 - Game design and development
 - Level design and player experience
 - Computer programming and problem-solving
 - Gameplay mechanics, debugging and testing
+- Lua programming fundamentals
 
 ## Portfolio roadmap
 
