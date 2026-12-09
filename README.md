@@ -1,26 +1,29 @@
 # Kavery Smith
 
-**Aspiring Game Developer | Game Design & Programming**
+**Game Development & Computer Programming Student | Software Testing | Simulation Technology**
 
-Game design and programming student at San Jacinto College exploring gameplay systems, level design and interactive experiences. Building practical projects that combine creative problem-solving with software development.
+Game development and computer programming student at San Jacinto College exploring gameplay systems, level design, software quality assurance and simulation technology.
 
 **[View my résumé](https://github.com/KaverySmith/KaverySmith/blob/main/RESUME.md)** · **[Portfolio website](https://kaverysmith.github.io/KaverySmith/)** · **[Learning starter](https://github.com/KaverySmith/KaverySmith/tree/main/starter-platformer)**
 
+## Education
+- San Jacinto College — Game Design and Development Occupational Certificate (expected May 2027)
+- San Jacinto College — Associate of Arts in General Studies (anticipated May 2028)
+- Homeschool High School Program (expected May 2028)
+
 ## Areas of focus
-- Game design and development
-- Level design and player experience
-- Computer programming and problem-solving
-- Gameplay mechanics, debugging and testing
-- Lua programming fundamentals
+- Lua programming fundamentals and programming logic
+- Game development, level design and player experience
+- Software testing, debugging and problem-solving
+- Simulation technology and artificial intelligence (interests)
 
-## Portfolio roadmap
-| Project | Focus | Status |
+## Original project roadmap
+| Project | Learning objectives | Status |
 | --- | --- | --- |
-| [Sky Steps — 2D Platformer](https://github.com/KaverySmith/KaverySmith/tree/main/starter-platformer) | Lua, movement, collision and game mechanics | AI-assisted starter; student customization and testing pending |
-| 3D Level Design Showcase | Explorable environment and design breakdown | Planned |
-| Programming Project | Algorithms, debugging and testing | Planned |
+| Original Lua-Based Video Game | Gameplay mechanics, interface design, Lua, debugging | Planned; [AI-assisted practice starter](https://github.com/KaverySmith/KaverySmith/tree/main/starter-platformer) available |
+| Interactive 3D Environment | Level design, environmental design, simulation, collision detection | Planned |
+| GameBreak AI — Automated Game Testing Engine | AI algorithms, automated QA, bug detection and technical documentation | Planned |
 
-## Development approach
-Each completed project will include source code, clear setup instructions, design notes, testing results and a demo where possible. The starter includes a game design document template, QA checklist and development roadmap.
+Goal: independently develop three substantial original projects before completing the occupational certificate. Each will include original source code, project description, screenshots, playable demo where applicable, languages and tools, technical challenges and solutions, verified testing results, personal contributions, repository link and AI assistance disclosure.
 
 *The learning starter is AI-assisted scaffolding, not completed independent work. Planned projects will be documented as they are developed.*
