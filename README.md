@@ -1,16 +1,26 @@
-## Hi there 👋
+# Kavery Smith
 
-<!--
-**KaverySmith/KaverySmith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Game Developer | Game Design & Programming**
 
-Here are some ideas to get you started:
+Game design and programming student exploring gameplay systems, level design and interactive experiences. Building practical projects that combine creative problem-solving with software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of focus
+
+- Game design and development
+- Level design and player experience
+- Computer programming and problem-solving
+- Gameplay mechanics, debugging and testing
+
+## Portfolio roadmap
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| 2D Platformer | Movement, collision and game mechanics | Planned |
+| 3D Level Design Showcase | Explorable environment and design breakdown | Planned |
+| Programming Project | Algorithms, debugging and testing | Planned |
+
+## Development approach
+
+Each completed project will include source code, clear setup instructions, design notes, testing results and a demo where possible. This portfolio will document learning and development as the projects progress.
+
+*Projects listed above are planned, not completed.*
